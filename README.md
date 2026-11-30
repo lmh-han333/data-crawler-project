@@ -18,3 +18,8 @@
 1. 安装依赖: `pip install -r requirements.txt`
 2. 运行爬虫: `python spider.py`
 3. 运行清洗: `python clean_data.py`
+
+## 🤖 中期检查：最小形态 Agent
+- `tools.py`: 实现了 `web_search` (注意：国内服务器调用可能会因网络超时自动降级) 和 `web_fetch` (完美运行)。
+- `agent_chat_example.py`: 主程序。实现了带工具调用的命令行聊天，请在此文件中填入自己的 API Key 运行。
+- *注意：真实的 `agent_chat.py` 包含个人密钥，已被加入 .gitignore 忽略。*
